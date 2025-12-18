@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Job Search</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        h2 { margin-bottom: 20px; }
+        input[type="text"] { padding: 10px; width: 300px; }
+        button { padding: 10px 15px; margin-left: 5px; cursor: pointer; }
+        .card {
+            padding: 15px;
+            border: 1px solid #ddd;
+            margin-top: 15px;
+            border-radius: 8px;
+            box-shadow: 1px 1px 6px #ccc;
+        }
+        .card h3 { margin: 0 0 10px 0; }
+        .card p { margin: 5px 0; }
+    </style>
+</head>
+<body>
+
+<h2>Job Search</h2>
+
+<input type="text" id="query" placeholder="Enter title, jobType, company, location, experience">
+<button onclick="search()">Search</button>
+
+<div id="result"></div>
+
+<script>
+    async function search() {
+        const q = document.getElementById("query").value.trim();
+        const resultDiv = document.getElementById("result");
+        resultDiv.innerHTML = "Loading...";
+
+        if (!q) {
+            resultDiv.innerHTML = "<p>Please enter a search term.</p>";
+            return;
+        }
+
+        try {
+            const response = await fetch(`http://localhost:8080/api/jobs/search?q=${encodeURIComponent(q)}`);
+            if (!response.ok) throw new Error("Network response was not ok");
+
+            const data = await response.json();
+            console.log(data);
+
+            if (data.length === 0) {
+                resultDiv.innerHTML = "<p>No jobs found.</p>";
+                return;
+            }
+
+            let html = "";
+            data.forEach(job => {
+                html += `
+                    <div class="card">
+                        <h3>${job.title} - ${job.company}</h3>
+                        <p><b>Location:</b> ${job.location}</p>
+                        <p><b>Job Type:</b> ${job.jobType}</p>
+                        <p><b>Experience:</b> ${job.experienceLevel}</p>
+                        <p><b>Description:</b> ${job.description}</p>
+                    </div>
+                `;
+            });
+
+            resultDiv.innerHTML = html;
+        } catch (err) {
+            resultDiv.innerHTML = `<p>Error fetching jobs: ${err.message}</p>`;
+        }
+    }
+
+    document.getElementById("query").addEventListener("keypress", function(e) {
+        if (e.key === "Enter") search();
+    });
+</script>
+
+</body>
+</html>

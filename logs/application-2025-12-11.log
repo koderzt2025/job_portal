@@ -1,0 +1,390 @@
+2025-12-11 14:31:22 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.3.Final
+2025-12-11 14:31:23 INFO  c.j.j.JobPortalBeApplication - Starting JobPortalBeApplication using Java 21.0.9 with PID 456 (C:\Users\Admin\Desktop\koderz_Git\JobPortalAPP\target\classes started by Admin in C:\Users\Admin\Desktop\koderz_Git\JobPortalAPP)
+2025-12-11 14:31:23 INFO  c.j.j.JobPortalBeApplication - No active profile set, falling back to 1 default profile: "default"
+2025-12-11 14:31:23 INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-12-11 14:31:23 INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-12-11 14:31:30 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-12-11 14:31:30 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Elasticsearch repositories in DEFAULT mode.
+2025-12-11 14:31:30 INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.jobportal.jobPortalBE.repository.EmployerProfileRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository, org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-12-11 14:31:30 INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.jobportal.jobPortalBE.repository.EmployerRegistrationRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository, org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-12-11 14:31:30 INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.jobportal.jobPortalBE.repository.SeekerJobCardRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository, org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-12-11 14:31:30 INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.jobportal.jobPortalBE.repository.SeekerProfileRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository, org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-12-11 14:31:30 INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.jobportal.jobPortalBE.repository.SeekerRegistrationRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository, org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-12-11 14:31:31 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 442 ms. Found 2 Elasticsearch repository interfaces.
+2025-12-11 14:31:31 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-12-11 14:31:31 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-11 14:31:31 INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data JPA - Could not safely identify store assignment for repository candidate interface com.jobportal.jobPortalBE.repository.EmployerProfileIndexRepository; If you want this repository to be a JPA repository, consider annotating your entities with one of these annotations: jakarta.persistence.Entity, jakarta.persistence.MappedSuperclass (preferred), or consider extending one of the following types with your repository: org.springframework.data.jpa.repository.JpaRepository
+2025-12-11 14:31:31 INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data JPA - Could not safely identify store assignment for repository candidate interface com.jobportal.jobPortalBE.repository.SeekerJobCardIndexRepository; If you want this repository to be a JPA repository, consider annotating your entities with one of these annotations: jakarta.persistence.Entity, jakarta.persistence.MappedSuperclass (preferred), or consider extending one of the following types with your repository: org.springframework.data.jpa.repository.JpaRepository
+2025-12-11 14:31:31 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 296 ms. Found 5 JPA repository interfaces.
+2025-12-11 14:31:35 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-12-11 14:31:35 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-12-11 14:31:35 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-11 14:31:35 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.48]
+2025-12-11 14:31:35 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-12-11 14:31:35 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 12146 ms
+2025-12-11 14:31:41 INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-11 14:31:42 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.33.Final
+2025-12-11 14:31:42 INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-12-11 14:31:43 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-11 14:31:44 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-12-11 14:31:46 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@54d36e29
+2025-12-11 14:31:46 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-12-11 14:31:46 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.44
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-12-11 14:31:51 INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-11 14:31:54 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-11 14:31:57 INFO  o.s.s.c.a.a.c.InitializeAuthenticationProviderBeanManagerConfigurer$InitializeAuthenticationProviderManagerConfigurer - Global AuthenticationManager configured with AuthenticationProvider bean with name authProvider
+2025-12-11 14:31:57 WARN  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2025-12-11 14:31:58 INFO  o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2025-12-11 14:32:10 INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-12-11 14:32:17 WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-11 14:32:20 INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2025-12-11 14:32:22 INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-12-11 14:32:22 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-12-11 14:32:22 INFO  c.j.j.JobPortalBeApplication - Started JobPortalBeApplication in 61.691 seconds (process running for 68.954)
+2025-12-11 14:37:18 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-11 14:37:18 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-12-11 14:37:18 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-11 14:37:18 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-12-11 14:37:19 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-12-11 14:39:23 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.3.Final
+2025-12-11 14:39:23 INFO  c.j.j.JobPortalBeApplication - Starting JobPortalBeApplication using Java 21.0.9 with PID 5368 (C:\Users\Admin\Desktop\koderz_Git\JobPortalAPP\target\classes started by Admin in C:\Users\Admin\Desktop\koderz_Git\JobPortalAPP)
+2025-12-11 14:39:23 INFO  c.j.j.JobPortalBeApplication - No active profile set, falling back to 1 default profile: "default"
+2025-12-11 14:39:23 INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-12-11 14:39:23 INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-12-11 14:39:28 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-12-11 14:39:28 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Elasticsearch repositories in DEFAULT mode.
+2025-12-11 14:39:28 INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.jobportal.jobPortalBE.repository.EmployerProfileRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository, org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-12-11 14:39:28 INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.jobportal.jobPortalBE.repository.EmployerRegistrationRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository, org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-12-11 14:39:28 INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.jobportal.jobPortalBE.repository.SeekerJobCardRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository, org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-12-11 14:39:28 INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.jobportal.jobPortalBE.repository.SeekerProfileRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository, org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-12-11 14:39:28 INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.jobportal.jobPortalBE.repository.SeekerRegistrationRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository, org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-12-11 14:39:28 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 229 ms. Found 2 Elasticsearch repository interfaces.
+2025-12-11 14:39:28 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-12-11 14:39:28 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-11 14:39:28 INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data JPA - Could not safely identify store assignment for repository candidate interface com.jobportal.jobPortalBE.repository.EmployerProfileIndexRepository; If you want this repository to be a JPA repository, consider annotating your entities with one of these annotations: jakarta.persistence.Entity, jakarta.persistence.MappedSuperclass (preferred), or consider extending one of the following types with your repository: org.springframework.data.jpa.repository.JpaRepository
+2025-12-11 14:39:28 INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data JPA - Could not safely identify store assignment for repository candidate interface com.jobportal.jobPortalBE.repository.SeekerJobCardIndexRepository; If you want this repository to be a JPA repository, consider annotating your entities with one of these annotations: jakarta.persistence.Entity, jakarta.persistence.MappedSuperclass (preferred), or consider extending one of the following types with your repository: org.springframework.data.jpa.repository.JpaRepository
+2025-12-11 14:39:28 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 147 ms. Found 5 JPA repository interfaces.
+2025-12-11 14:39:31 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-12-11 14:39:31 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-12-11 14:39:31 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-11 14:39:31 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.48]
+2025-12-11 14:39:32 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-12-11 14:39:32 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 8769 ms
+2025-12-11 14:39:33 INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-11 14:39:33 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.33.Final
+2025-12-11 14:39:34 INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-12-11 14:39:35 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-11 14:39:35 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-12-11 14:39:36 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@69a50999
+2025-12-11 14:39:36 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-12-11 14:39:37 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.44
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-12-11 14:39:40 INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-11 14:39:41 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-11 14:39:42 INFO  o.s.s.c.a.a.c.InitializeAuthenticationProviderBeanManagerConfigurer$InitializeAuthenticationProviderManagerConfigurer - Global AuthenticationManager configured with AuthenticationProvider bean with name authProvider
+2025-12-11 14:39:42 WARN  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2025-12-11 14:39:44 INFO  o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2025-12-11 14:39:45 INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-12-11 14:39:49 WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-11 14:39:50 INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2025-12-11 14:39:51 INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-12-11 14:39:51 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-12-11 14:39:52 INFO  c.j.j.JobPortalBeApplication - Started JobPortalBeApplication in 30.649 seconds (process running for 32.352)
+2025-12-11 15:45:11 WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=44m5s81ms434µs300ns).
+2025-12-11 15:51:04 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-11 15:51:04 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-12-11 15:51:04 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-11 15:51:04 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-12-11 15:51:04 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-12-11 17:01:04 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.3.Final
+2025-12-11 17:01:04 INFO  c.j.j.JobPortalBeApplication - Starting JobPortalBeApplication using Java 21.0.9 with PID 5144 (C:\Users\Admin\Desktop\koderz_Git\JobPortalAPP\target\classes started by Admin in C:\Users\Admin\Desktop\koderz_Git\JobPortalAPP)
+2025-12-11 17:01:04 INFO  c.j.j.JobPortalBeApplication - No active profile set, falling back to 1 default profile: "default"
+2025-12-11 17:01:05 INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-12-11 17:01:05 INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-12-11 17:01:12 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-12-11 17:01:12 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Elasticsearch repositories in DEFAULT mode.
+2025-12-11 17:01:12 INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.jobportal.jobPortalBE.repository.EmployerProfileRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository, org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-12-11 17:01:12 INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.jobportal.jobPortalBE.repository.EmployerRegistrationRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository, org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-12-11 17:01:12 INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.jobportal.jobPortalBE.repository.SeekerJobCardRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository, org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-12-11 17:01:12 INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.jobportal.jobPortalBE.repository.SeekerProfileRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository, org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-12-11 17:01:12 INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.jobportal.jobPortalBE.repository.SeekerRegistrationRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository, org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-12-11 17:01:12 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 320 ms. Found 2 Elasticsearch repository interfaces.
+2025-12-11 17:01:12 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-12-11 17:01:12 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-11 17:01:12 INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data JPA - Could not safely identify store assignment for repository candidate interface com.jobportal.jobPortalBE.repository.EmployerProfileIndexRepository; If you want this repository to be a JPA repository, consider annotating your entities with one of these annotations: jakarta.persistence.Entity, jakarta.persistence.MappedSuperclass (preferred), or consider extending one of the following types with your repository: org.springframework.data.jpa.repository.JpaRepository
+2025-12-11 17:01:12 INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data JPA - Could not safely identify store assignment for repository candidate interface com.jobportal.jobPortalBE.repository.SeekerJobCardIndexRepository; If you want this repository to be a JPA repository, consider annotating your entities with one of these annotations: jakarta.persistence.Entity, jakarta.persistence.MappedSuperclass (preferred), or consider extending one of the following types with your repository: org.springframework.data.jpa.repository.JpaRepository
+2025-12-11 17:01:12 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 158 ms. Found 5 JPA repository interfaces.
+2025-12-11 17:01:16 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-12-11 17:01:16 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-12-11 17:01:16 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-11 17:01:16 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.48]
+2025-12-11 17:01:17 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-12-11 17:01:17 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 11692 ms
+2025-12-11 17:01:18 INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-11 17:01:19 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.33.Final
+2025-12-11 17:01:19 INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-12-11 17:01:21 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-11 17:01:21 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-12-11 17:01:23 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1090d396
+2025-12-11 17:01:23 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-12-11 17:01:23 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.44
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-12-11 17:01:28 INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-11 17:01:28 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-11 17:01:30 INFO  o.s.s.c.a.a.c.InitializeAuthenticationProviderBeanManagerConfigurer$InitializeAuthenticationProviderManagerConfigurer - Global AuthenticationManager configured with AuthenticationProvider bean with name authProvider
+2025-12-11 17:01:30 WARN  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2025-12-11 17:01:32 INFO  o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2025-12-11 17:01:34 INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-12-11 17:01:38 WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-11 17:01:39 INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2025-12-11 17:01:41 INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-12-11 17:01:41 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-12-11 17:01:41 INFO  c.j.j.JobPortalBeApplication - Started JobPortalBeApplication in 39.258 seconds (process running for 46.014)
+2025-12-11 17:01:48 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-11 17:01:48 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-12-11 17:01:48 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 5 ms
+2025-12-11 17:01:48 INFO  c.j.jobPortalBE.config.JwtFilter - here is  JWTFilter is trigger for URL:/employer/register
+2025-12-11 17:02:14 INFO  c.j.jobPortalBE.config.JwtFilter - here is  JWTFilter is trigger for URL:/employer/login
+2025-12-11 17:09:02 INFO  c.j.jobPortalBE.config.JwtFilter - here is  JWTFilter is trigger for URL:/employer/employer/profile/create/employerId=1
+2025-12-11 17:09:02 INFO  c.j.jobPortalBE.config.JwtFilter - extrated token:eyJhbGciOiJIUzI1NiJ9.eyJ1c2VydHlwZSI6ImVtcGxveWVyIiwicHJvZmlsZWNvbXBsZXRlIjp0cnVlLCJzdWIiOiJhbW9sQGdtYWlsLmNvbSIsImlhdCI6MTc2NTQ1MjczNiwiZXhwIjoxNzY2MDU3NTM2fQ.7EesWTwE313h4d2lT-jSi6r4IBRt4AyabRlk56WkGmY
+2025-12-11 17:09:02 INFO  c.j.jobPortalBE.config.JwtFilter - 📧 Extracted Email from Token: amol@gmail.com
+2025-12-11 17:09:03 INFO  c.j.jobPortalBE.config.JwtFilter - Loaded  user Details:amol@gmail.com
+2025-12-11 17:09:03 INFO  c.j.jobPortalBE.config.JwtFilter - token validation successfully for:amol@gmail.com
+2025-12-11 17:09:03 WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource employer/employer/profile/create/employerId=1.]
+2025-12-11 17:09:18 INFO  c.j.jobPortalBE.config.JwtFilter - here is  JWTFilter is trigger for URL:/employer/employer/profile/create
+2025-12-11 17:09:18 INFO  c.j.jobPortalBE.config.JwtFilter - extrated token:eyJhbGciOiJIUzI1NiJ9.eyJ1c2VydHlwZSI6ImVtcGxveWVyIiwicHJvZmlsZWNvbXBsZXRlIjp0cnVlLCJzdWIiOiJhbW9sQGdtYWlsLmNvbSIsImlhdCI6MTc2NTQ1MjczNiwiZXhwIjoxNzY2MDU3NTM2fQ.7EesWTwE313h4d2lT-jSi6r4IBRt4AyabRlk56WkGmY
+2025-12-11 17:09:18 INFO  c.j.jobPortalBE.config.JwtFilter - 📧 Extracted Email from Token: amol@gmail.com
+2025-12-11 17:09:18 INFO  c.j.jobPortalBE.config.JwtFilter - Loaded  user Details:amol@gmail.com
+2025-12-11 17:09:18 INFO  c.j.jobPortalBE.config.JwtFilter - token validation successfully for:amol@gmail.com
+2025-12-11 17:09:18 WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource employer/employer/profile/create.]
+2025-12-11 17:09:34 INFO  c.j.jobPortalBE.config.JwtFilter - here is  JWTFilter is trigger for URL:/employer/profile/create
+2025-12-11 17:09:34 INFO  c.j.jobPortalBE.config.JwtFilter - extrated token:eyJhbGciOiJIUzI1NiJ9.eyJ1c2VydHlwZSI6ImVtcGxveWVyIiwicHJvZmlsZWNvbXBsZXRlIjp0cnVlLCJzdWIiOiJhbW9sQGdtYWlsLmNvbSIsImlhdCI6MTc2NTQ1MjczNiwiZXhwIjoxNzY2MDU3NTM2fQ.7EesWTwE313h4d2lT-jSi6r4IBRt4AyabRlk56WkGmY
+2025-12-11 17:09:34 INFO  c.j.jobPortalBE.config.JwtFilter - 📧 Extracted Email from Token: amol@gmail.com
+2025-12-11 17:09:34 INFO  c.j.jobPortalBE.config.JwtFilter - Loaded  user Details:amol@gmail.com
+2025-12-11 17:09:34 INFO  c.j.jobPortalBE.config.JwtFilter - token validation successfully for:amol@gmail.com
+2025-12-11 17:09:34 WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource employer/profile/create.]
+2025-12-11 17:09:42 INFO  c.j.jobPortalBE.config.JwtFilter - here is  JWTFilter is trigger for URL:/employer/profile/create/employerId=1
+2025-12-11 17:09:42 INFO  c.j.jobPortalBE.config.JwtFilter - extrated token:eyJhbGciOiJIUzI1NiJ9.eyJ1c2VydHlwZSI6ImVtcGxveWVyIiwicHJvZmlsZWNvbXBsZXRlIjp0cnVlLCJzdWIiOiJhbW9sQGdtYWlsLmNvbSIsImlhdCI6MTc2NTQ1MjczNiwiZXhwIjoxNzY2MDU3NTM2fQ.7EesWTwE313h4d2lT-jSi6r4IBRt4AyabRlk56WkGmY
+2025-12-11 17:09:42 INFO  c.j.jobPortalBE.config.JwtFilter - 📧 Extracted Email from Token: amol@gmail.com
+2025-12-11 17:09:42 INFO  c.j.jobPortalBE.config.JwtFilter - Loaded  user Details:amol@gmail.com
+2025-12-11 17:09:42 INFO  c.j.jobPortalBE.config.JwtFilter - token validation successfully for:amol@gmail.com
+2025-12-11 17:09:42 WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'GET' is not supported]
+2025-12-11 17:09:51 INFO  c.j.jobPortalBE.config.JwtFilter - here is  JWTFilter is trigger for URL:/employer/profile/create/employerId=1
+2025-12-11 17:09:51 INFO  c.j.jobPortalBE.config.JwtFilter - extrated token:eyJhbGciOiJIUzI1NiJ9.eyJ1c2VydHlwZSI6ImVtcGxveWVyIiwicHJvZmlsZWNvbXBsZXRlIjp0cnVlLCJzdWIiOiJhbW9sQGdtYWlsLmNvbSIsImlhdCI6MTc2NTQ1MjczNiwiZXhwIjoxNzY2MDU3NTM2fQ.7EesWTwE313h4d2lT-jSi6r4IBRt4AyabRlk56WkGmY
+2025-12-11 17:09:51 INFO  c.j.jobPortalBE.config.JwtFilter - 📧 Extracted Email from Token: amol@gmail.com
+2025-12-11 17:09:51 INFO  c.j.jobPortalBE.config.JwtFilter - Loaded  user Details:amol@gmail.com
+2025-12-11 17:09:51 INFO  c.j.jobPortalBE.config.JwtFilter - token validation successfully for:amol@gmail.com
+2025-12-11 17:09:51 WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.method.annotation.MethodArgumentTypeMismatchException: Method parameter 'employerId': Failed to convert value of type 'java.lang.String' to required type 'java.lang.Long'; For input string: "employerId=1"]
+2025-12-11 17:12:33 INFO  c.j.jobPortalBE.config.JwtFilter - here is  JWTFilter is trigger for URL:/employer/profile/create/1
+2025-12-11 17:12:33 INFO  c.j.jobPortalBE.config.JwtFilter - extrated token:eyJhbGciOiJIUzI1NiJ9.eyJ1c2VydHlwZSI6ImVtcGxveWVyIiwicHJvZmlsZWNvbXBsZXRlIjp0cnVlLCJzdWIiOiJhbW9sQGdtYWlsLmNvbSIsImlhdCI6MTc2NTQ1MjczNiwiZXhwIjoxNzY2MDU3NTM2fQ.7EesWTwE313h4d2lT-jSi6r4IBRt4AyabRlk56WkGmY
+2025-12-11 17:12:33 INFO  c.j.jobPortalBE.config.JwtFilter - 📧 Extracted Email from Token: amol@gmail.com
+2025-12-11 17:12:34 INFO  c.j.jobPortalBE.config.JwtFilter - Loaded  user Details:amol@gmail.com
+2025-12-11 17:12:34 INFO  c.j.jobPortalBE.config.JwtFilter - token validation successfully for:amol@gmail.com
+2025-12-11 17:14:09 INFO  c.j.jobPortalBE.config.JwtFilter - here is  JWTFilter is trigger for URL:/seeker/register
+2025-12-11 17:14:34 INFO  c.j.jobPortalBE.config.JwtFilter - here is  JWTFilter is trigger for URL:/seeker/login
+2025-12-11 17:16:01 INFO  c.j.jobPortalBE.config.JwtFilter - here is  JWTFilter is trigger for URL:/seeker/find-company
+2025-12-11 17:16:01 INFO  c.j.jobPortalBE.config.JwtFilter - extrated token:eyJhbGciOiJIUzI1NiJ9.eyJ1c2VydHlwZSI6InNlZWtlciIsInByb2ZpbGVjb21wbGV0ZSI6dHJ1ZSwic3ViIjoiYW1vbEBnbWFpbC5jb20iLCJpYXQiOjE3NjU0NTM0NzUsImV4cCI6MTc2NjA1ODI3NX0.1wXEF5_ou84R_OroQFLL7FQ1XVhphm7r5MtbxdCSLa0
+2025-12-11 17:16:01 INFO  c.j.jobPortalBE.config.JwtFilter - 📧 Extracted Email from Token: amol@gmail.com
+2025-12-11 17:16:01 INFO  c.j.jobPortalBE.config.JwtFilter - Loaded  user Details:amol@gmail.com
+2025-12-11 17:16:01 INFO  c.j.jobPortalBE.config.JwtFilter - token validation successfully for:amol@gmail.com
+2025-12-11 17:20:45 INFO  c.j.jobPortalBE.config.JwtFilter - here is  JWTFilter is trigger for URL:/employer/profile/1/uploadLogo
+2025-12-11 17:21:15 INFO  c.j.jobPortalBE.config.JwtFilter - here is  JWTFilter is trigger for URL:/employer/profile/1/uploadLogo
+2025-12-11 17:21:15 INFO  c.j.jobPortalBE.config.JwtFilter - extrated token:eyJhbGciOiJIUzI1NiJ9.eyJ1c2VydHlwZSI6ImVtcGxveWVyIiwicHJvZmlsZWNvbXBsZXRlIjp0cnVlLCJzdWIiOiJhbW9sQGdtYWlsLmNvbSIsImlhdCI6MTc2NTQ1MjczNiwiZXhwIjoxNzY2MDU3NTM2fQ.7EesWTwE313h4d2lT-jSi6r4IBRt4AyabRlk56WkGmY
+2025-12-11 17:21:15 INFO  c.j.jobPortalBE.config.JwtFilter - 📧 Extracted Email from Token: amol@gmail.com
+2025-12-11 17:21:15 INFO  c.j.jobPortalBE.config.JwtFilter - Loaded  user Details:amol@gmail.com
+2025-12-11 17:21:15 INFO  c.j.jobPortalBE.config.JwtFilter - token validation successfully for:amol@gmail.com
+2025-12-11 17:21:42 INFO  c.j.jobPortalBE.config.JwtFilter - here is  JWTFilter is trigger for URL:/employer/login
+2025-12-11 17:22:01 INFO  c.j.jobPortalBE.config.JwtFilter - here is  JWTFilter is trigger for URL:/employer/profile/1/uploadLogo
+2025-12-11 17:22:01 INFO  c.j.jobPortalBE.config.JwtFilter - extrated token:eyJhbGciOiJIUzI1NiJ9.eyJ1c2VydHlwZSI6ImVtcGxveWVyIiwicHJvZmlsZWNvbXBsZXRlIjp0cnVlLCJzdWIiOiJhbW9sQGdtYWlsLmNvbSIsImlhdCI6MTc2NTQ1MzkwMywiZXhwIjoxNzY2MDU4NzAzfQ.g7sSZAwZMGUYh5-lES4lUWV6nPackWE1K2rbo8wmZEk
+2025-12-11 17:22:01 INFO  c.j.jobPortalBE.config.JwtFilter - 📧 Extracted Email from Token: amol@gmail.com
+2025-12-11 17:22:01 INFO  c.j.jobPortalBE.config.JwtFilter - Loaded  user Details:amol@gmail.com
+2025-12-11 17:22:01 INFO  c.j.jobPortalBE.config.JwtFilter - token validation successfully for:amol@gmail.com
+2025-12-11 17:22:26 INFO  c.j.jobPortalBE.config.JwtFilter - here is  JWTFilter is trigger for URL:/employer/login
+2025-12-11 17:23:31 INFO  c.j.jobPortalBE.config.JwtFilter - here is  JWTFilter is trigger for URL:/employer/profile/1/uploadLogo
+2025-12-11 17:23:31 INFO  c.j.jobPortalBE.config.JwtFilter - extrated token:eyJhbGciOiJIUzI1NiJ9.eyJ1c2VydHlwZSI6ImVtcGxveWVyIiwicHJvZmlsZWNvbXBsZXRlIjp0cnVlLCJzdWIiOiJhbW9sQGdtYWlsLmNvbSIsImlhdCI6MTc2NTQ1Mzk0OCwiZXhwIjoxNzY2MDU4NzQ4fQ.G65H6KTyqYPdDaWA13H98glko32FALqv5iU427nbN5E
+2025-12-11 17:23:31 INFO  c.j.jobPortalBE.config.JwtFilter - 📧 Extracted Email from Token: amol@gmail.com
+2025-12-11 17:23:31 INFO  c.j.jobPortalBE.config.JwtFilter - Loaded  user Details:amol@gmail.com
+2025-12-11 17:23:31 INFO  c.j.jobPortalBE.config.JwtFilter - token validation successfully for:amol@gmail.com
+2025-12-11 17:26:23 INFO  c.j.jobPortalBE.config.JwtFilter - here is  JWTFilter is trigger for URL:/employer/profile/1/uploadLogo
+2025-12-11 17:26:23 INFO  c.j.jobPortalBE.config.JwtFilter - extrated token:eyJhbGciOiJIUzI1NiJ9.eyJ1c2VydHlwZSI6ImVtcGxveWVyIiwicHJvZmlsZWNvbXBsZXRlIjp0cnVlLCJzdWIiOiJhbW9sQGdtYWlsLmNvbSIsImlhdCI6MTc2NTQ1Mzk0OCwiZXhwIjoxNzY2MDU4NzQ4fQ.G65H6KTyqYPdDaWA13H98glko32FALqv5iU427nbN5E
+2025-12-11 17:26:23 INFO  c.j.jobPortalBE.config.JwtFilter - 📧 Extracted Email from Token: amol@gmail.com
+2025-12-11 17:26:23 INFO  c.j.jobPortalBE.config.JwtFilter - Loaded  user Details:amol@gmail.com
+2025-12-11 17:26:23 INFO  c.j.jobPortalBE.config.JwtFilter - token validation successfully for:amol@gmail.com
+2025-12-11 17:40:31 INFO  c.j.jobPortalBE.config.JwtFilter - here is  JWTFilter is trigger for URL:/employer/profile/1/uploadLogo
+2025-12-11 17:40:31 INFO  c.j.jobPortalBE.config.JwtFilter - extrated token:eyJhbGciOiJIUzI1NiJ9.eyJ1c2VydHlwZSI6ImVtcGxveWVyIiwicHJvZmlsZWNvbXBsZXRlIjp0cnVlLCJzdWIiOiJhbW9sQGdtYWlsLmNvbSIsImlhdCI6MTc2NTQ1Mzk0OCwiZXhwIjoxNzY2MDU4NzQ4fQ.G65H6KTyqYPdDaWA13H98glko32FALqv5iU427nbN5E
+2025-12-11 17:40:31 INFO  c.j.jobPortalBE.config.JwtFilter - 📧 Extracted Email from Token: amol@gmail.com
+2025-12-11 17:40:31 INFO  c.j.jobPortalBE.config.JwtFilter - Loaded  user Details:amol@gmail.com
+2025-12-11 17:40:31 INFO  c.j.jobPortalBE.config.JwtFilter - token validation successfully for:amol@gmail.com
+2025-12-11 17:51:48 INFO  c.j.jobPortalBE.config.JwtFilter - here is  JWTFilter is trigger for URL:/employer/login
+2025-12-11 17:52:33 INFO  c.j.jobPortalBE.config.JwtFilter - here is  JWTFilter is trigger for URL:/employer/profile/1/uploadLogo
+2025-12-11 17:52:33 INFO  c.j.jobPortalBE.config.JwtFilter - extrated token:eyJhbGciOiJIUzI1NiJ9.eyJ1c2VydHlwZSI6ImVtcGxveWVyIiwicHJvZmlsZWNvbXBsZXRlIjp0cnVlLCJzdWIiOiJhbW9sQGdtYWlsLmNvbSIsImlhdCI6MTc2NTQ1NTcwOSwiZXhwIjoxNzY2MDYwNTA5fQ.uuNY15wwfCMaWg36ya7X3konqVAz7itzJ0XE1ii4DcM
+2025-12-11 17:52:33 INFO  c.j.jobPortalBE.config.JwtFilter - 📧 Extracted Email from Token: amol@gmail.com
+2025-12-11 17:52:34 INFO  c.j.jobPortalBE.config.JwtFilter - Loaded  user Details:amol@gmail.com
+2025-12-11 17:52:34 INFO  c.j.jobPortalBE.config.JwtFilter - token validation successfully for:amol@gmail.com
+2025-12-11 17:52:44 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-11 17:52:44 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-12-11 17:52:45 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-11 17:52:45 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-12-11 17:52:45 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-12-11 17:58:40 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.3.Final
+2025-12-11 17:58:40 INFO  c.j.j.JobPortalBeApplication - Starting JobPortalBeApplication using Java 21.0.9 with PID 3640 (C:\Users\Admin\Desktop\koderz_Git\JobPortalAPP\target\classes started by Admin in C:\Users\Admin\Desktop\koderz_Git\JobPortalAPP)
+2025-12-11 17:58:40 INFO  c.j.j.JobPortalBeApplication - No active profile set, falling back to 1 default profile: "default"
+2025-12-11 17:58:41 INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-12-11 17:58:41 INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-12-11 17:58:48 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-12-11 17:58:48 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Elasticsearch repositories in DEFAULT mode.
+2025-12-11 17:58:49 INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.jobportal.jobPortalBE.repository.EmployerProfileRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository, org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-12-11 17:58:49 INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.jobportal.jobPortalBE.repository.EmployerRegistrationRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository, org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-12-11 17:58:49 INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.jobportal.jobPortalBE.repository.SeekerJobCardRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository, org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-12-11 17:58:49 INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.jobportal.jobPortalBE.repository.SeekerProfileRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository, org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-12-11 17:58:49 INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.jobportal.jobPortalBE.repository.SeekerRegistrationRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository, org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-12-11 17:58:49 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 415 ms. Found 2 Elasticsearch repository interfaces.
+2025-12-11 17:58:49 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-12-11 17:58:49 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-11 17:58:49 INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data JPA - Could not safely identify store assignment for repository candidate interface com.jobportal.jobPortalBE.repository.EmployerProfileIndexRepository; If you want this repository to be a JPA repository, consider annotating your entities with one of these annotations: jakarta.persistence.Entity, jakarta.persistence.MappedSuperclass (preferred), or consider extending one of the following types with your repository: org.springframework.data.jpa.repository.JpaRepository
+2025-12-11 17:58:49 INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data JPA - Could not safely identify store assignment for repository candidate interface com.jobportal.jobPortalBE.repository.SeekerJobCardIndexRepository; If you want this repository to be a JPA repository, consider annotating your entities with one of these annotations: jakarta.persistence.Entity, jakarta.persistence.MappedSuperclass (preferred), or consider extending one of the following types with your repository: org.springframework.data.jpa.repository.JpaRepository
+2025-12-11 17:58:49 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 253 ms. Found 5 JPA repository interfaces.
+2025-12-11 17:58:54 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-12-11 17:58:55 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-12-11 17:58:55 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-11 17:58:55 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.48]
+2025-12-11 17:58:55 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-12-11 17:58:55 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 14448 ms
+2025-12-11 17:58:58 INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-11 17:58:58 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.33.Final
+2025-12-11 17:58:58 INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-12-11 17:59:00 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-11 17:59:00 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-12-11 17:59:01 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@60a7df90
+2025-12-11 17:59:01 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-12-11 17:59:02 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.44
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-12-11 17:59:06 INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-11 17:59:06 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-11 17:59:08 INFO  o.s.s.c.a.a.c.InitializeAuthenticationProviderBeanManagerConfigurer$InitializeAuthenticationProviderManagerConfigurer - Global AuthenticationManager configured with AuthenticationProvider bean with name authProvider
+2025-12-11 17:59:08 WARN  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2025-12-11 17:59:10 INFO  o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2025-12-11 17:59:11 INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-12-11 17:59:16 WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-11 17:59:18 INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2025-12-11 17:59:19 INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-12-11 17:59:19 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-12-11 17:59:20 INFO  c.j.j.JobPortalBeApplication - Started JobPortalBeApplication in 43.182 seconds (process running for 47.172)
+2025-12-11 17:59:50 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-11 17:59:50 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-12-11 17:59:50 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 6 ms
+2025-12-11 17:59:51 INFO  c.j.jobPortalBE.config.JwtFilter - here is  JWTFilter is trigger for URL:/employer/login
+2025-12-11 18:00:45 INFO  c.j.jobPortalBE.config.JwtFilter - here is  JWTFilter is trigger for URL:/employer/profile/1/uploadLogo
+2025-12-11 18:00:45 INFO  c.j.jobPortalBE.config.JwtFilter - extrated token:eyJhbGciOiJIUzI1NiJ9.eyJ1c2VydHlwZSI6ImVtcGxveWVyIiwicHJvZmlsZWNvbXBsZXRlIjp0cnVlLCJzdWIiOiJhbW9sQGdtYWlsLmNvbSIsImlhdCI6MTc2NTQ1NjE5OCwiZXhwIjoxNzY2MDYwOTk4fQ.IGi773RsqzVM0faqQU0lU4v-FJhG78RcqM3dpjg3zjA
+2025-12-11 18:00:45 INFO  c.j.jobPortalBE.config.JwtFilter - 📧 Extracted Email from Token: amol@gmail.com
+2025-12-11 18:00:45 INFO  c.j.jobPortalBE.config.JwtFilter - Loaded  user Details:amol@gmail.com
+2025-12-11 18:00:45 INFO  c.j.jobPortalBE.config.JwtFilter - token validation successfully for:amol@gmail.com
+2025-12-11 18:01:01 INFO  c.j.jobPortalBE.config.JwtFilter - here is  JWTFilter is trigger for URL:/employer/profile/1/uploadLogo
+2025-12-11 18:01:01 INFO  c.j.jobPortalBE.config.JwtFilter - extrated token:eyJhbGciOiJIUzI1NiJ9.eyJ1c2VydHlwZSI6ImVtcGxveWVyIiwicHJvZmlsZWNvbXBsZXRlIjp0cnVlLCJzdWIiOiJhbW9sQGdtYWlsLmNvbSIsImlhdCI6MTc2NTQ1NjE5OCwiZXhwIjoxNzY2MDYwOTk4fQ.IGi773RsqzVM0faqQU0lU4v-FJhG78RcqM3dpjg3zjA
+2025-12-11 18:01:01 INFO  c.j.jobPortalBE.config.JwtFilter - 📧 Extracted Email from Token: amol@gmail.com
+2025-12-11 18:01:01 INFO  c.j.jobPortalBE.config.JwtFilter - Loaded  user Details:amol@gmail.com
+2025-12-11 18:01:01 INFO  c.j.jobPortalBE.config.JwtFilter - token validation successfully for:amol@gmail.com
+2025-12-11 18:01:30 INFO  c.j.jobPortalBE.config.JwtFilter - here is  JWTFilter is trigger for URL:/employer/profile/1/uploadLogo
+2025-12-11 18:01:30 INFO  c.j.jobPortalBE.config.JwtFilter - extrated token:eyJhbGciOiJIUzI1NiJ9.eyJ1c2VydHlwZSI6ImVtcGxveWVyIiwicHJvZmlsZWNvbXBsZXRlIjp0cnVlLCJzdWIiOiJhbW9sQGdtYWlsLmNvbSIsImlhdCI6MTc2NTQ1NjE5OCwiZXhwIjoxNzY2MDYwOTk4fQ.IGi773RsqzVM0faqQU0lU4v-FJhG78RcqM3dpjg3zjA
+2025-12-11 18:01:30 INFO  c.j.jobPortalBE.config.JwtFilter - 📧 Extracted Email from Token: amol@gmail.com
+2025-12-11 18:01:30 INFO  c.j.jobPortalBE.config.JwtFilter - Loaded  user Details:amol@gmail.com
+2025-12-11 18:01:30 INFO  c.j.jobPortalBE.config.JwtFilter - token validation successfully for:amol@gmail.com
+2025-12-11 18:03:52 INFO  c.j.jobPortalBE.config.JwtFilter - here is  JWTFilter is trigger for URL:/employer/profile/1/uploadLogo
+2025-12-11 18:03:52 INFO  c.j.jobPortalBE.config.JwtFilter - extrated token:eyJhbGciOiJIUzI1NiJ9.eyJ1c2VydHlwZSI6ImVtcGxveWVyIiwicHJvZmlsZWNvbXBsZXRlIjp0cnVlLCJzdWIiOiJhbW9sQGdtYWlsLmNvbSIsImlhdCI6MTc2NTQ1NjE5OCwiZXhwIjoxNzY2MDYwOTk4fQ.IGi773RsqzVM0faqQU0lU4v-FJhG78RcqM3dpjg3zjA
+2025-12-11 18:03:52 INFO  c.j.jobPortalBE.config.JwtFilter - 📧 Extracted Email from Token: amol@gmail.com
+2025-12-11 18:03:52 INFO  c.j.jobPortalBE.config.JwtFilter - Loaded  user Details:amol@gmail.com
+2025-12-11 18:03:52 INFO  c.j.jobPortalBE.config.JwtFilter - token validation successfully for:amol@gmail.com
+2025-12-11 18:08:36 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-11 18:08:36 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-12-11 18:08:36 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-11 18:08:36 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-12-11 18:08:36 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-12-11 18:09:02 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.3.Final
+2025-12-11 18:09:02 INFO  c.j.j.JobPortalBeApplication - Starting JobPortalBeApplication using Java 21.0.9 with PID 12816 (C:\Users\Admin\Desktop\koderz_Git\JobPortalAPP\target\classes started by Admin in C:\Users\Admin\Desktop\koderz_Git\JobPortalAPP)
+2025-12-11 18:09:02 INFO  c.j.j.JobPortalBeApplication - No active profile set, falling back to 1 default profile: "default"
+2025-12-11 18:09:02 INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-12-11 18:09:02 INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-12-11 18:09:09 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-12-11 18:09:09 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Elasticsearch repositories in DEFAULT mode.
+2025-12-11 18:09:10 INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.jobportal.jobPortalBE.repository.EmployerProfileRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository, org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-12-11 18:09:10 INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.jobportal.jobPortalBE.repository.EmployerRegistrationRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository, org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-12-11 18:09:10 INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.jobportal.jobPortalBE.repository.SeekerJobCardRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository, org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-12-11 18:09:10 INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.jobportal.jobPortalBE.repository.SeekerProfileRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository, org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-12-11 18:09:10 INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.jobportal.jobPortalBE.repository.SeekerRegistrationRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository, org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-12-11 18:09:10 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 328 ms. Found 2 Elasticsearch repository interfaces.
+2025-12-11 18:09:10 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-12-11 18:09:10 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-11 18:09:10 INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data JPA - Could not safely identify store assignment for repository candidate interface com.jobportal.jobPortalBE.repository.EmployerProfileIndexRepository; If you want this repository to be a JPA repository, consider annotating your entities with one of these annotations: jakarta.persistence.Entity, jakarta.persistence.MappedSuperclass (preferred), or consider extending one of the following types with your repository: org.springframework.data.jpa.repository.JpaRepository
+2025-12-11 18:09:10 INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data JPA - Could not safely identify store assignment for repository candidate interface com.jobportal.jobPortalBE.repository.SeekerJobCardIndexRepository; If you want this repository to be a JPA repository, consider annotating your entities with one of these annotations: jakarta.persistence.Entity, jakarta.persistence.MappedSuperclass (preferred), or consider extending one of the following types with your repository: org.springframework.data.jpa.repository.JpaRepository
+2025-12-11 18:09:10 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 136 ms. Found 5 JPA repository interfaces.
+2025-12-11 18:09:13 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-12-11 18:09:13 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-12-11 18:09:14 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-11 18:09:14 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.48]
+2025-12-11 18:09:14 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-12-11 18:09:14 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 11677 ms
+2025-12-11 18:09:16 INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-11 18:09:17 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.33.Final
+2025-12-11 18:09:17 INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-12-11 18:09:18 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-11 18:09:18 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-12-11 18:09:20 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@16cfecdb
+2025-12-11 18:09:20 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-12-11 18:09:20 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.44
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-12-11 18:09:25 INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-11 18:09:25 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-11 18:09:27 INFO  o.s.s.c.a.a.c.InitializeAuthenticationProviderBeanManagerConfigurer$InitializeAuthenticationProviderManagerConfigurer - Global AuthenticationManager configured with AuthenticationProvider bean with name authProvider
+2025-12-11 18:09:27 WARN  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2025-12-11 18:09:29 INFO  o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2025-12-11 18:09:30 INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-12-11 18:09:34 WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-11 18:09:36 INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2025-12-11 18:09:40 INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-12-11 18:09:40 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-12-11 18:09:40 INFO  c.j.j.JobPortalBeApplication - Started JobPortalBeApplication in 40.673 seconds (process running for 43.354)
+2025-12-11 18:09:52 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-11 18:09:52 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-12-11 18:09:52 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 4 ms
+2025-12-11 18:09:52 INFO  c.j.jobPortalBE.config.JwtFilter - here is  JWTFilter is trigger for URL:/employer/login
+2025-12-11 18:10:21 INFO  c.j.jobPortalBE.config.JwtFilter - here is  JWTFilter is trigger for URL:/employer/profile/1/uploadLogo
+2025-12-11 18:10:21 INFO  c.j.jobPortalBE.config.JwtFilter - extrated token:eyJhbGciOiJIUzI1NiJ9.eyJ1c2VydHlwZSI6ImVtcGxveWVyIiwicHJvZmlsZWNvbXBsZXRlIjp0cnVlLCJzdWIiOiJhbW9sQGdtYWlsLmNvbSIsImlhdCI6MTc2NTQ1NjgwMCwiZXhwIjoxNzY2MDYxNjAwfQ.bZ_E5WTf5wP4-MxynW86bH3-l3ug_E92epVJ4zKgxSs
+2025-12-11 18:10:22 INFO  c.j.jobPortalBE.config.JwtFilter - 📧 Extracted Email from Token: amol@gmail.com
+2025-12-11 18:10:22 INFO  c.j.jobPortalBE.config.JwtFilter - Loaded  user Details:amol@gmail.com
+2025-12-11 18:10:22 INFO  c.j.jobPortalBE.config.JwtFilter - token validation successfully for:amol@gmail.com
+2025-12-11 18:30:31 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-11 18:30:31 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-12-11 18:30:31 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-11 18:30:31 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-12-11 18:30:31 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
